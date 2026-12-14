@@ -82,7 +82,7 @@ a {
     color: #b84ab4;
     text-decoration: none;
 }
-
+img{max-width: 100%}
 .first-graph:first-letter {
 	float: left;
 	color: #37424A;
